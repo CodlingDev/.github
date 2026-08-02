@@ -13,17 +13,19 @@ Apple 플랫폼의 자연스러운 사용 경험, 사용자가 통제할 수 있
 | **Gantto** | 개인과 소규모 팀을 위한 macOS 간트차트 앱. 작업 일정을 직접 조정하고 iCloud로 동기화·공유할 수 있습니다. | [Support & documentation](https://github.com/CodlingDev/Gantto-support) |
 | **MEOW — Sticky Notes** | 빠르게 기록하고 Markdown으로 확인하며 AirDrop으로 공유할 수 있는 local-first macOS 메모 앱입니다. | [Support & privacy](https://github.com/CodlingDev/MEOW-Support) |
 
-## Open source & experiments
+## Other projects
 
-- [**LT**](https://github.com/CodlingDev/LT) — macOS에서 한/영 입력 소스 전환 지연을 줄이는 Swift 유틸리티
-- [**DONlize**](https://github.com/CodlingDev/DONlize) — 반복적인 Revit 작업을 줄이기 위한 C# 기반 BIM 자동화 도구
+- [**LT**](https://github.com/CodlingDev/LT) — macOS에서 한/영 입력 소스 전환 지연을 줄이는 Swift 유틸리티. App Store에는 출시하지 않았으며 GitHub 저장소에서 직접 공개·배포합니다.
+- [**DONlize**](https://github.com/CodlingDev/DONlize) — 반복적인 Revit 작업을 줄이기 위해 C#, .NET Framework 4.8, Revit API, Windows Forms로 개발 중인 BIM 자동화 프로젝트. 아직 배포하지 않았습니다.
 
-## How we build
+## Technology
 
-- Native experiences for macOS, iOS, and watchOS
-- Swift, SwiftUI, AppKit, CloudKit, and C#
-- Local-first or iCloud-backed data when it fits the product
-- Focused interfaces without unnecessary accounts, tracking, or complexity
+| Area | Stack |
+| --- | --- |
+| Apple platform products | Swift, SwiftUI, AppKit, CloudKit |
+| Revit automation with DONlize | C#, .NET Framework 4.8, Revit API, Windows Forms |
+
+프로젝트마다 실제 플랫폼, 기술 스택, 배포 상태를 구분해 공개합니다.
 
 ## Support & contact
 
